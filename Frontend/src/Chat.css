@@ -1,0 +1,61 @@
+.chats {
+    max-width: 700px;
+    overflow-y: auto;
+    padding: 2rem;
+    margin: 0 auto;
+    height: 80vh;
+}
+
+/* Center content when newChat is true */
+.chats.empty {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.startNewChat {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-align: center;
+}
+
+.userDiv {
+    display: flex;
+    justify-content: flex-end;
+    margin: 0.5rem 0;
+}
+
+.gptDiv {
+    display: flex;
+    justify-content: flex-start;
+    margin: 0.5rem 0;
+    font-size: 0.9rem;
+}
+
+.userMessage {
+    background-color: #323232;
+    padding: 10px 20px;
+    border-radius: 14px;
+    max-width: 60%;
+    word-wrap: break-word;
+}
+
+/* GPT messages (markdown, code, etc.) */
+.gptDiv p,
+.gptDiv pre,
+.gptDiv code {
+    background: #1e1e1e;
+    padding: 10px 20px;
+    border-radius: 14px;
+    max-width: 60%;
+    word-wrap: break-word;
+}
+
+.hljs {
+    border-radius: 14px !important;
+}
+
+pre {
+    white-space: pre-wrap;
+}
